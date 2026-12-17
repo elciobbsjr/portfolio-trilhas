@@ -10,7 +10,7 @@ Apresentar minha trajetória, conhecimentos técnicos e projetos de forma respon
 
 - Apresentação pessoal, conhecimentos técnicos e links profissionais.
 - Catálogo de projetos dividido entre Trilhas Inova 3, engenharia/automação e formação complementar em IA e dados.
-- Demonstração local do Desafio 2 (formulário com máscaras e validação de quatro campos).
+- Demonstração online do Desafio 2 (formulário com máscaras e validação de quatro campos).
 - Links para os repositórios, certificados e vídeos de demonstração disponíveis.
 - Layout responsivo com navegação entre páginas e suporte à preferência por movimento reduzido.
 
@@ -42,7 +42,10 @@ A demonstração do formulário é uma cópia estática da versão atualizada do
 
 ## Publicação
 
-O site é compatível com GitHub Pages, a partir da branch `main` e da pasta `/ (root)`, sem compilação. Link previsto após habilitar a publicação: https://elciobbsjr.github.io/portfolio-trilhas/
+O site está publicado no GitHub Pages, a partir da branch `main` e da pasta `/ (root)`, sem compilação.
+
+- [Acessar o portfólio](https://elciobbsjr.github.io/portfolio-trilhas/)
+- [Testar o formulário](https://elciobbsjr.github.io/portfolio-trilhas/demo/formulario/index.html)
 
 ## Contato
 
