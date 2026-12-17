@@ -13,6 +13,8 @@ function showPage(pageId){
 
   if(selectedPage){
     selectedPage.classList.add("active");
+    const heading=selectedPage.querySelector("h2");
+    if(heading){heading.tabIndex=-1;heading.focus({preventScroll:true});}
 
     window.scrollTo({
       top:0,
@@ -29,12 +31,12 @@ navButtons.forEach(button=>{
 });
 
 certificadosBtn.addEventListener("click",()=>{
-  window.open(certificadosLink,"_blank");
+  window.open(certificadosLink,"_blank","noopener,noreferrer");
 });
 
 const glassButtons=document.querySelectorAll(".glass-button");
 
-glassButtons.forEach(button=>{
+if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) glassButtons.forEach(button=>{
   let currentX=button.offsetWidth/2;
   let currentY=button.offsetHeight/2;
 
